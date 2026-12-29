@@ -6,7 +6,10 @@ Student at [42 Heilbronn](https://www.42heilbronn.de) (project-based, peer-revie
 
 - **[Corner Greenhouse](https://store.steampowered.com/app/5861140)**: a cozy idle game about breeding variegated Alocasia, in a small window in the corner of your screen. Demo live on Steam since December 2026. Godot.
 - **[pixel_forge](https://github.com/lkubler/pixel_forge)**: Godot 4 addon that renders 3D scenes as pixel art in real time. Palette quantization in Oklab, light-aware outlines, a stepped animation clock. Open source.
-- **Software work for arcadia**: a small service for the OpenSpace Heilbronn booking page that sends the weekly security sheet and room-briefing reminders. In production. TypeScript, Docker -- Frontend and backend reworks on the OpenSpace website -- Projektmanagement- and social tool "Missionboard".
+- **Software for Arkadia Heilbronn** (OpenSpace), in production:
+  - security briefing service that sends the weekly security sheet and room-briefing reminders (TypeScript, Docker)
+  - frontend and backend reworks of the OpenSpace website
+  - "Missionboard", a project management and social tool
 
 ### Building
 
@@ -20,12 +23,11 @@ Student at [42 Heilbronn](https://www.42heilbronn.de) (project-based, peer-revie
 - [minishell](https://github.com/HelloX3030/minishell): bash-like shell in C (pipes, redirections, `&&`/`||`, wildcards)
 - [miniRT](https://github.com/nlewicki/MiniRT): ray tracer in C with reflections and multiple lights
 - [webserv](https://github.com/nlewicki/webserv): HTTP/1.1 server in C++17 with a single `poll()` loop and CGI
-- ...
+- plus the rest of the 42 core curriculum, from the first C projects to C++ modules, threads (philosophers), networking and Docker (Inception)
 
 ### Hackathons
 
 - NASA Space Apps 2026: [M.H.U.D.](https://github.com/lkubler/NASA-SpaceApp-26), a route planner in the astronaut's helmet display on a 3D Mars map
 - [START Hack 2026](https://github.com/lkubler/StartHack2026), St. Gallen
-
 
 [Steam](https://store.steampowered.com/app/5861140)
