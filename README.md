@@ -1,4 +1,4 @@
-A lot of different things get me excited, so far that has meant games, trading systems, developer tools and whatever caught my interest next. I just love creating.
+A lot of different things get me excited. So far that has meant games, trading systems, developer tools and whatever caught my interest next. I just love creating.
 
 Student at [42 Heilbronn](https://www.42heilbronn.de) (project-based, peer-reviewed, mostly C and C++) and Business Informatics at Hochschule Heilbronn.
 
