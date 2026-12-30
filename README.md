@@ -13,7 +13,7 @@ Student at [42 Heilbronn](https://www.42heilbronn.de) (project-based, peer-revie
 
 ### Building
 
-- **Algorithmic trading**: an intraday momentum screener with news-catalyst validation, live on a small Interactive Brokers account, plus research into backtesting and alternative signals. Private.
+- **Algorithmic trading**: an intraday momentum system with news-catalyst validation, live on a small Interactive Brokers account. Architecture in [catalyst-trader](https://github.com/lkubler/catalyst-trader), research in [market-research-notes](https://github.com/lkubler/market-research-notes).
 - **Gipfelblüte**: a keyboard-first research terminal in Rust for building and testing trading models, with an AI agent that uses the same tools as the user. Team of two, in development.
 - **A Dwarf with a Bug Problem**: the next game. Side-on tower defense with 10,000 enemies on screen, rendered with pixel_forge.
 
